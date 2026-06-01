@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Didact+Gothic&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Didact+Gothic&family=Marcellus&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Didact+Gothic&family=Marcellus&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Didact+Gothic&family=Marcellus&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary my_header">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="images/fabulux-logo.webp" alt="Logo here"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center " id="navbarNav">
+                <ul class="navbar-nav ">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">SERVICES</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            PAGES
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            BLOG
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <button type="button" class="btn btn-primary btn-lg button_contact ">CONTACT US</button>
+        </div>
+    </nav>
+    <section class="background_section">
+        <div class="container h-100">
+            <div class="row">
+                <div class="col-12 align-items-start h-100 d-flex justify-content-center flex-column ">
+                    <div class="background_content">
+                        <h6>WELCOME TO FABULUX</h6>
+                    </div>
+                    <h1 class="wecancreate_heading">We Can Create What You</h1>
+                    <h1 class="imagine_heading"> Imagine.</h1>
+                    <p class="heading-para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
+                        luctus
+                        nec ullamcorper
+                        mattis, pulvinar dapibus leo.</p>
+                </div>
+            </div>
+
+            <div class="discover d-flex flex-column flex-md-row">
+                <div class="discover_more">
+                    <button type="button" class="btn btn-primary btn-lg discover_button font-12">DISCOVER
+                        MORE</button>
+                </div>
+                <div class="appointment d-flex  align-items-center">
+                    <div class="icon_phone">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="appointment_call">
+                        <p class="make">MAKE APPOINTMENT</p>
+                        <P class="phone">+123 456 789</P>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section class="know_more ps-md-4 pe-md-4">
+        <div class="container d-flex ">
+            <div class="row">
+                <div class="col-lg-6 know_background col-md-12">
+                    <h6 class="mini_heading">
+                        KNOW MORE ABOUT US
+                    </h6>
+                    <h2 class="big_heading">There is a kind of beauty in imperfection</h2>
+                    <p class="know_para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                        nec
+                        ullamcorper mattis, pulvinar dapibus leo.</p>
+                    <button type="button" class="btn btn-primary btn-lg discover_button ">ABOUT US</button>
+                    <div class="image_about1 pt-4 pb-4 position-relative">
+                        <img src="images/imageabout1.webp" class="images_about1_class">
+                        <div class="image_about_text-box ">
+                            <div class="text_container position-static position-md-absolute pt-4">
+                                <h3> There is a kind of beauty</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis, pulvinar dapibus leo.</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 pt-md-5 ps-5">
+                    <div class="image-column">
+                        <div class="image_back_border"></div>
+                        <img src="images/ABOUT.webp" class="image_about">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="beautiful">
+        <div class="container">
+            <h6 class="mini_heading">GET BEAUTIFUL WITH US</h6>
+            <h2 class="big_heading">Highlight your natural beauty with Us</h2>
+            <p class="pt-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                ullamcorper mattis,
+                pulvinar dapibus leo.</p>
+            <div class="row pb-5 pt-4">
+                <div class="col-lg-3 col-md-6 pb-md-5  ps-3 pe-2 highlight">
+                    <div class="beauty_image">
+                        <img src="images/beautyimage1.webp" class="beautiful-image">
+                    </div>
+                    <div class="beauty_textbox">
+                        <h6>DISC 15%</h6>
+                        <h3>Cinematic Makeup</h3>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 pb-md-5  ps-3 pe-2 highlight">
+                    <div class="beauty_image">
+                        <img src="images/beautyimage2.webp" class="beautiful-image">
+                    </div>
+                    <div class="beauty_textbox">
+                        <h6>DISC 25%</h6>
+                        <h3>Faishon Makeup</h3>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 pb-md-5  ps-3 pe-2 highlight">
+                    <div class="beauty_image">
+                        <img src="images/beautyimage3.webp" class="beautiful-image">
+                    </div>
+                    <div class="beauty_textbox">
+                        <h6>DISC 20%</h6>
+                        <h3>Hair Makeup</h3>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 pb-md-5  ps-3 pe-2 highlight">
+                    <div class="beauty_image">
+                        <img src="images/beautyimage4.webp" class="beautiful-image">
+                    </div>
+                    <div class="beauty_textbox">
+                        <h6>DISC 10%</h6>
+                        <h3>Bridal Makeup</h3>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-lg view_button ">VIEW ALL SERVICES</button>
+        </div>
+    </section>
+    <section class="know_more ps-md-4 pe-md-4">
+        <div class="container d-flex ">
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <h6 class="mini_heading">
+                        THE BEST BEAUTY RITUALS
+                    </h6>
+                    <h2 class="big_heading">We care for the perfectionist in you.</h2>
+                    <p class="know_para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                        nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                    <div class="hygiene_safety d-flex mb-3">
+                        <div class="icon_class">
+                            <i class="fa-solid fa-check"></i>
+
+                        </div>
+
+                        <div class="hygiene_textbox mb-3">
+                            <h3>Hygiene and Safety</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                        </div>
+                    </div>
+                    <div class="hygiene_safety d-flex mb-3">
+                        <div class="icon_class">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="hygiene_textbox">
+                            <h3>Professional Services</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                        </div>
+
+                    </div>
+                    <div class="hygiene_safety d-flex ">
+                        <div class="icon_class">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+
+
+                        <div class="hygiene_textbox">
+                            <h3>Stylish Makeovers</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 pt-md-5 ps-5">
+                    <div class="image-column">
+                        <img src="images/Dailymakeupimg.webp" class="image_about">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="slider">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div id="carouselExampleCaptions" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                                class="active slider_indicators" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                                aria-label="Slide 2" class="slider_indicators"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                                aria-label="Slide 3" class="slider_indicators"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="" class="d-block w-100 slider_image" alt="...">
+                                <div class="carousel-caption d-none d-md-block slider_caption">
+                                    <h5>John Doe</h5>
+                                    <p>Designation</p>
+                                </div>
+                                <div class="slider_text_container">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna aliqua</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="" class="d-block w-100 slider_image" alt="...">
+                                <div class="carousel-caption d-none d-md-block slider_caption">
+                                    <h5>Anushree</h5>
+                                    <p>Developer</p>
+                                </div>
+                                <div class="slider_text_container">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna aliqua</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="" class="d-block w-100 slider_image" alt="...">
+                                <div class="carousel-caption d-none d-md-block slider_caption">
+                                    <h5>Agarwal</h5>
+                                    <p>Surname</p>
+                                </div>
+                                <div class="slider_text_container">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                        incididunt ut labore et dolore magna aliqua</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="treatments_prices ps-md-4 pe-md-4">
+        <div class="container d-flex ">
+            <div class="row">
+                <div class="col-lg-5 col-md-12 pt-md-5 ">
+                    <div class="image-column_price">
+                        <img src="images/pricetreatment123.webp" class="image_about">
+                        <div class="experience_12 d-md-flex ">
+                            <div class="number">
+                                <p>12+</p>
+                            </div>
+                            <div class="years">
+                                <p class="years_experience">Years Experience</p>
+                                <p class="para_years">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-7  col-md-12 ">
+                    <h6 class="mini_heading pb-2">
+                        TREATMENTS & PRICES
+                    </h6>
+                    <h2 class=" big_heading pb-2">Because being beautiful should never harm you</h2>
+
+                    <div class="treatment_name d-flex ">
+                        <div class="treatment_textbox pb-2">
+                            <h3>Face Treatments</h3>
+                            <p>There are many variations of passages</p>
+                        </div>
+                        <div class="dashed_line">
+
+                        </div>
+                        <div class="treatment_price">
+                            <p> $50</p>
+                        </div>
+                    </div>
+                    <div class="treatment_name d-flex ">
+                        <div class="treatment_textbox pb-2">
+                            <h3>Facial & Message</h3>
+                            <p>There are many variations of passages.</p>
+                        </div>
+                        <div class="dashed_line">
+
+                        </div>
+                        <div class="treatment_price">
+                            <p> $50</p>
+                        </div>
+                    </div>
+                    <div class="treatment_name d-flex ">
+                        <div class="treatment_textbox pb-2">
+                            <h3>Hair Treatment</h3>
+                            <p>There are many variations of passages</p>
+                        </div>
+                        <div class="dashed_line">
+
+                        </div>
+                        <div class="treatment_price">
+                            <p> $50</p>
+                        </div>
+                    </div>
+                    <div class="treatment_name d-flex ">
+                        <div class="treatment_textbox pb-2">
+                            <h3>Manicure & Padicure</h3>
+                            <p>Many variations of passages of available</p>
+                        </div>
+                        <div class="dashed_line">
+
+                        </div>
+                        <div class="treatment_price">
+                            <p> $50</p>
+                        </div>
+                    </div>
+                    <div class="treatment_name d-flex ">
+                        <div class="treatment_textbox pb-2">
+                            <h3>Hand/nail Moisturizer</h3>
+                            <p>There are many variations of passages</p>
+                        </div>
+                        <div class="dashed_line">
+
+                        </div>
+                        <div class="treatment_price">
+                            <p> $50</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bringing_the_joy  d-flex align-items-center justify-content-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 ">
+
+                    <div class="bringing_joy_text">
+                        <h6 class="mini_heading">Discount 20%</h6>
+                        <h2 class="big_heading">Bringing the joy of creativity!
+                            Book An Appointment</h2>
+                    </div>
+                    <div class="bringing_modal">
+                        <!-- Button trigger modal -->
+                        <button type="button" class="btn btn-primary modal_button" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+
+                        <!-- Modal -->
+                        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+
+                                        <button type="button" class="btn-close modal_closebutton"
+                                            data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <iframe src="https://www.youtube.com/embed/vpAJ0s5S2t0?si=GEPWtcmmqvFNSdLE"
+                                            title="YouTube video player" frameborder="0"
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="Professional_cosmetologists">
+        <div class="container">
+            <div class="row">
+                <h6 class="mini_heading">OUR TEAM</h6>
+                <h2 class="big_heading">Professional cosmetologists</h2>
+                <div class="col-lg-3 col-md-6 ">
+                    <div class="team_image"> <img src="images/teamfabulux1.webp" class="team_professional">
+
+                        <div class="profession_textbox">
+                            <div class="team_border"></div>
+                            <h3>Tiana</h3>
+                            <p>Founder & Hair Styler</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="team_image">
+                        <img src="images/teamfabulux2.webp" class="team_professional">
+
+                        <div class="profession_textbox">
+                            <div class="team_border"></div>
+                            <h3>Sofia</h3>
+                            <p>Co-Founder & Fashion Styler</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-3 col-md-6 professional_container">
+                    <div class="team_image">
+                        <img src="images/teamfabulux3.webp" class="team_professional">
+
+                        <div class="profession_textbox">
+                            <div class="team_border"></div>
+                            <h3>Efrina</h3>
+                            <p>Makeup Artist</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-3 col-md-6 professional_container">
+                    <div class="team_image">
+                        <img src="images/teamfabulux4.webp" class="team_professional">
+
+                        <div class="profession_textbox">
+                            <div class="team_border"></div>
+                            <h3>Nita</h3>
+                            <p>Makeup Styler</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class=" book_appointment">
+        <div class="container-fluid  ">
+            <div class="row appointemnt_row ps-5">
+                <div class="col-lg-12">
+                    <div class="book_appointment_container pb-4">
+                        <h6 class="mini_heading pb-2">
+                            BOOK APPOINTMENT
+                        </h6>
+                        <h2 class="big_heading pb-2">Bringing the joy of creativity! Book An Appointment</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row gap-4">
+                <div class="col-lg-4 col-md-5 p-0">
+                    <div class="image-appointment">
+                        <img src="images/whyusimg123.webp" class="image_about_appointment">
+                    </div>
+                </div>
+                <div class="col-lg-6  col-md-6 ">
+                    <h3 class="subheading">Bringing the joy of creativity!
+                        Book An Appointment</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper
+                        mattis, pulvinar dapibus leo.</p>
+
+                    <form class="row g-3 form_class mt-3">
+                        <div class="col-md-6">
+                            <label for="inputEmail4" class="form-label">FIRST NAME*</label>
+                            <input type="email" class="form-control" id="inputEmail4" placeholder="First name">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputPassword4" class="form-label">LAST NAME*</label>
+                            <input type="password" class="form-control" id="inputPassword4" placeholder="Last name">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="inputEmail4" class="form-label">TELEPHONE*</label>
+                            <input type="email" class="form-control" id="inputEmail4" placeholder="Telephone">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputState" class="form-label">TREATMENT*</label>
+                            <select id="inputState" class="form-select">
+                                <option>Select</option>
+                                <option value="Treatment">Treatment 1</option>
+                                <option>Treatment 2</option>
+                                <option>Treatment 3</option>
+                                <option>Treatment 4</option>
+                                <option>Treatment 5</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleFormControlTextarea1" class="form-label">MESSAGE</label>
+                            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"
+                                placeholder="Note"></textarea>
+                        </div>
+                        <div class="col-12"><button type="submit"
+                                class="btn btn-primary btn-lg discover_button submit_button">SUBMIT
+                                BUTTON</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+    <section class="article_news">
+        <div class="container d-lg-flex ">
+            <div class="row">
+                <div class="col-12 articles_image_container">
+                    <div class="articles_news_container pb-4 ">
+                        <h6 class="mini_heading pb-2">
+                            ARTICLES & NEWS
+                        </h6>
+                        <h2 class="big_heading pb-2">Latest News</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                            ullamcorper mattis, pulvinar dapibus leo.</p>
+                        <div class="col-12"><button type="button" class="btn btn-primary btn-lg discover_button">MORE
+                                ARTICLE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="card">
+                        <img src="images/servicesdailymakeup.webp" class="card-img-top article_image" alt="...">
+                        <div class="card-body article_image_textbox">
+                            <h4 class="card-text">Chic & Glam: Your Daily Dose of Beauty Inspiration</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <div class="card">
+                        <img src="images/Event-amkeupimg1223.webp" class="card-img-top article_image" alt="...">
+                        <div class="card-body article_image_textbox">
+                            <h4 class="card-text">Unveiling Beauty: Your Guide to Radiant Hair, Skin, and Style</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+    <footer>
+        <div class="footer_content_container d-flex align-items-center justify-content-center">
+            <div class="row">
+                <div class="col-12 ">
+                    <div class="footer_image_container d-flex justify-content-center">
+                        <img src="images/Fabuluxlogowhite.webp" class="footer_image">
+
+                    </div>
+                    <div class="footer_content">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                            ullamcorper
+                            mattis, pulvinar dapibus leo.</p>
+                    </div>
+
+                    <nav class="navbar navbar-expand-lg bg-body-tertiary my_footer">
+                        <div class="collapse navbar-collapse justify-content-center " id="navbarNav">
+                            <ul class="navbar-nav ">
+                                <li class="nav-item">
+                                    <a class="nav-link " aria-current="page" href="#">HOME</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">ABOUT</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">SERVICES</a>
+                                </li>
+                                <li class="nav-item ">
+                                    <a class="nav-link " href="#">CONTACT US
+                                    </a>
+                                </li>
+
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="#">BLOG</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                    <div class="footer_icons d-flex justify-content-center">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_copyright d-md-flex align-items-center ">
+            <div class="copyright">
+                <p>Copyright © 2025. All rights reserved</p>
+            </div>
+            <div class="terms_conditions">
+                <p>Terms & Conditions-Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

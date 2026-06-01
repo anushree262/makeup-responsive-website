@@ -1,0 +1,1126 @@
+:root {
+    /* font */
+    --catamaran: 'catamaran', sans-serif;
+    --marcellus: 'marcellus', sans-serif;
+    --playfair: 'Playfair Display', sans-serif;
+    --weight4: 400;
+    --weight5: 500;
+    --weight6: 600;
+    /* color */
+    --main_color: rgb(102, 58, 48);
+    --white: #ffffff;
+    --nav-hover: #e7d3c5;
+    --know-more: #FFF6EF;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.my_header {
+    background-color: #ffff !important;
+}
+
+.my_header .navbar-brand img {
+    width: 130px;
+}
+
+.my_header .navbar-nav a {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.my_header .button_contact {
+    font-size: 1.6rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight4);
+    background-color: var(--main_color);
+    border: 1px transparent;
+    border-radius: 0;
+    padding: 10px 35px;
+}
+
+.my_header li.nav-item {
+    padding: 1.5rem 0.7rem;
+}
+
+.my_header .navbar-nav a:hover {
+    background-color: var(--nav-hover);
+}
+
+.border_content h6::after {
+    content: 'hello';
+    border-bottom: 1px solid white;
+}
+
+.background_section {
+    background-image: url(images/backgrpund.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 75rem;
+    padding: 12.8rem 1rem;
+}
+
+.background_section h6 {
+    font-size: 1.6rem;
+    font-family: 'catarman', sans-serif;
+    font-weight: var(--weight5);
+    color: var(--white);
+}
+
+.background_section .wecancreate_heading {
+    font-size: 8.4rem;
+    font-family: 'marcellus', sans-serif;
+    font-weight: var(--weight6);
+    color: #ffff;
+    max-width: 600px;
+    line-height: 8.4rem;
+}
+
+.background_section .imagine_heading {
+    font-size: 8.4rem;
+    font-family: var(--playfair);
+    font-weight: var(--weight5);
+    color: #ffff;
+    font-style: italic;
+}
+
+.background_section .heading-para {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #ffff;
+    max-width: 403px;
+    padding-bottom: 20px;
+}
+
+.discover_button {
+    font-size: 1.6rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight4);
+    background-color: var(--main_color);
+    border: 1px solid #fff;
+    border-radius: 0;
+    padding: 12px 25px;
+}
+
+.submit_button {
+    width: 100%;
+}
+
+.discover {
+
+    gap: 40px;
+}
+
+.appointment {
+    gap: 10px;
+}
+
+.appointment_call .make {
+    font-size: 1.6rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: #ffff;
+}
+
+.appointment_call .phone {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #ffff;
+}
+
+.appointment i {
+    font-size: 24px;
+    color: var(--main_color);
+    width: 4.8rem;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4.8rem;
+}
+
+.know_more {
+    background-color: var(--know-more);
+    padding: 10rem 0;
+}
+
+.mini_heading {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.big_heading {
+    font-size: 5.4rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.know_more .know_para {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+    padding-bottom: 20px;
+}
+
+.image_about {
+    width: 500px;
+    float: right;
+    padding-right: 30px;
+    z-index: 9;
+    position: relative;
+}
+
+.image-column {
+    position: relative;
+
+}
+
+.image-column::after {
+    content: '';
+    height: 51.1rem;
+    width: 44.4rem;
+    border: solid 1px var(--nav-hover);
+    position: absolute;
+    top: -34px;
+    left: 36px;
+    z-index: 1;
+
+}
+
+
+.know_more .container {
+    gap: 30px;
+}
+
+.know_background {
+    background-image: url(images/backgroundflower11.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.images_about1_class {
+    width: 400px;
+    float: right;
+}
+
+.image_about_text-box {
+    background-color: var(--main_color);
+}
+
+.image_about_text-box h3 {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--white);
+}
+
+.image_about_text-box {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #fff;
+    padding: 39px;
+    position: absolute;
+    max-width: 370px;
+    top: 15rem;
+    left: -3rem;
+}
+
+.beauty_image {
+    border: 1px solid var(--nav-hover);
+}
+
+.beautiful {
+    text-align: center;
+    padding: 8em 1em 8em 1em;
+}
+
+.beautiful p {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+}
+
+.beautiful-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.view_button {
+    font-size: 1.6rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight4);
+    background-color: var(--main_color);
+    border: 1px solid #fff;
+    border-radius: 0;
+    padding: 12px 25px;
+}
+
+.highlight {
+    position: relative;
+}
+
+.beauty_textbox {
+    background-color: #ffffff;
+    padding: 3.2rem 6rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 68%);
+
+}
+
+.beauty_textbox h3 {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.beauty_textbox h6 {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: 500;
+    color: var(--main_color);
+}
+
+.hygiene_textbox h3 {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.hygiene_textbox p {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+}
+
+.hygiene_safety {
+    gap: 20px;
+}
+
+.hygiene_safety i {
+    font-size: 1.5rem;
+    color: #fff;
+    padding: 8px;
+    background-color: var(--main_color);
+    width: 3rem;
+}
+
+.slider {
+    background-color: var(--main_color);
+    background-image: url(images/footer_flower.webp);
+    background-size: cover;
+    height: 37rem;
+    position: relative;
+    background-position: center;
+}
+
+.slider_indicators {
+    border-radius: 50% !important;
+    width: 1.1rem !important;
+    height: 1.1rem !important;
+}
+
+.slider_image {
+    height: 28rem;
+    visibility: hidden;
+}
+
+.slider_text_container {
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    text-align: center;
+    font-family: var(--marcellus);
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: white;
+}
+
+.slider .slider_caption h5 {
+    font-family: var(--catamaran) !important;
+    font-weight: 600 !important;
+    font-size: 2rem !important;
+}
+
+.slider .slider_caption p {
+    font-family: var(--catamaran) !important;
+    font-weight: 400 !important;
+    font-size: 1.6rem !important;
+}
+
+.treatments_prices {
+    background-color: #fff;
+    padding: 8em 1em 10em 1em;
+}
+
+.treatment_textbox h3 {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.treatment_textbox p {
+    font-size: 1.4rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+}
+
+.treatment_price {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.image-column_price {
+    position: relative;
+
+}
+
+.image-column_price::after {
+    content: '';
+    height: 51.1rem;
+    width: 44.4rem;
+    border: solid 1px var(--nav-hover);
+    position: absolute;
+    top: -34px;
+    left: 36px;
+    z-index: 1;
+
+}
+
+.image_about_appointment {
+    width: 100%;
+    height: 66rem;
+    object-fit: cover;
+
+
+}
+
+.dashed_line {
+    border-bottom: 1px dashed var(--main_color);
+    width: 63%;
+    height: 21px;
+}
+
+.experience_12 {
+    background-color: VAR(--main_color);
+    position: absolute;
+    top: 314px;
+    max-width: 364px;
+    padding: 4.8rem;
+    left: -22px;
+    z-index: 12;
+
+}
+
+.experience_12 .number {
+    font-size: 8.4rem;
+    font-family: var(--playfair);
+    font-weight: var(--weight5);
+    color: #ffff;
+    font-style: italic;
+}
+
+.years .years_experience {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--white);
+    line-height: 3rem;
+}
+
+.para_years {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #ffffff;
+}
+
+.image-treatment {
+    position: relative;
+}
+
+.modal_button {
+    background-color: var(--main_color);
+    font-size: 3rem;
+    padding: 2.2rem 2.4rem;
+    border: 1px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: 26rem;
+    left: 1rem;
+}
+
+.modal_button:hover {
+    background-color: white;
+    color: var(--main_color);
+    border: 1px solid white;
+}
+
+.modal-content {
+    height: 26rem;
+    background-color: transparent;
+}
+
+.modal-dialog {
+    margin: 0;
+    max-width: none;
+}
+
+.modal-header {
+    border: 0;
+}
+
+.modal-body {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.modal-body iframe {
+    width: 40rem;
+}
+
+.modal_closebutton {
+    font-size: 2rem;
+    color: var(--main_color);
+}
+
+.bringing_the_joy {
+    background-image: url(images/calltoactionimagebackground.webp);
+    background-position: center;
+    background-size: cover;
+    height: 45rem;
+    position: relative;
+    border-left: 1px solid var(--white);
+}
+
+.bringing_the_joy h6 {
+    color: #ffffff;
+}
+
+.bringing_the_joy h2 {
+    color: #ffffff;
+    max-width: 800px;
+}
+
+.bringing_joy_text {
+    height: 70rem;
+
+    width: 100%;
+    position: absolute;
+    top: 130%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding-left: 12rem;
+}
+
+.team_professional {
+    width: 100%;
+    height: 50rem;
+    object-fit: cover;
+
+}
+
+.team_image {
+    position: relative;
+}
+
+.profession_textbox {
+    position: absolute;
+    bottom: 1rem;
+    left: 2rem;
+    text-align: center;
+    width: 84%;
+    align-items: center;
+}
+
+.Professional_cosmetologists {
+    padding: 11.2rem 1.6rem;
+}
+
+.Professional_cosmetologists h3 {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+    background-color: #fff;
+    padding: 1rem 8rem;
+}
+
+.Professional_cosmetologists p {
+    font-size: 1.4rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight5);
+    color: #ffffff;
+}
+
+.team_border {
+    border: 1px solid #fff;
+    width: 100%;
+    height: 37.8rem;
+}
+
+.book_appointment_container {
+    padding: 11.2rem 1.6rem 4.8rem 1.6rem;
+}
+
+.book_appointment_container h2 {
+    max-width: 800px;
+}
+
+.book_appointment .subheading {
+    font-size: 2.8rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+    max-width: 400px;
+}
+
+.book_appointment {
+    background-color: var(--know-more);
+    background-image: url(images/background-appointment.webp);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+}
+
+.book_appointment p {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+    max-width: 450px;
+}
+
+.form_class label {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.form_class :placeholder-shown {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+    padding: 1rem 0;
+}
+
+.form_class input {
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid var(--main_color);
+    border-radius: 0;
+}
+
+.form_class select {
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid var(--main_color);
+    border-radius: 0;
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+    padding: 1rem 0;
+}
+
+.form_class textarea {
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid var(--main_color);
+    border-radius: 0;
+}
+
+.articles_news_container p {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #7A7A7A;
+}
+
+.articles_image_container {
+    background-image: url(images/article-flower.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.article_image {
+    width: 100%;
+}
+
+.article_news {
+    padding: 11.2rem 1.6rem;
+}
+
+.article_news .card {
+    border-color: var(--nav-hover) !important;
+    padding: 3.2rem;
+    border-radius: 0;
+}
+
+.article_news .container {
+    gap: 9rem;
+}
+
+.article_image_textbox h4 {
+    font-size: 2rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight5);
+    color: var(--main_color);
+}
+
+.footer_content_container {
+    background-color: var(--main_color);
+    padding: 5rem 0;
+    background-image: url(images/footer_flower.webp);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer_content_container p {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: #fff;
+    padding: 2rem 0;
+    max-width: 410px;
+}
+
+.footer_content_container .bg-body-tertiary {
+    background-color: transparent;
+}
+
+.my_footer .navbar-nav a {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight5);
+    color: var(--white);
+}
+
+.my_footer.button_contact {
+    font-size: 1.6rem;
+    font-family: var(--marcellus);
+    font-weight: var(--weight4);
+    background-color: var(--white);
+    border: 1px transparent;
+    border-radius: 0;
+    padding: 10px 35px;
+}
+
+.my_footer li.nav-item {
+    margin: 0 2rem;
+}
+
+.my_footer .navbar-nav a:hover {
+    color: var(--nav-hover);
+}
+
+.my_footer {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--nav-hover);
+    padding-bottom: 2rem;
+}
+
+.footer_content_container .row {
+    padding: 2rem;
+    width: 90%;
+}
+
+.footer_content {
+    display: flex;
+    justify-content: center;
+}
+
+.footer_icons a {
+    color: var(--main_color);
+    background-color: white;
+    font-size: 2rem;
+    padding: 1rem;
+    border-radius: 50%;
+    margin: 1rem;
+}
+
+.copyright {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: var(--main_color);
+}
+
+.terms_conditions {
+    font-size: 1.6rem;
+    font-family: var(--catamaran);
+    font-weight: var(--weight4);
+    color: var(--main_color);
+}
+
+.footer_copyright {
+    justify-content: space-between;
+    padding: 1.5rem 1.5rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+    border-color: var(--main_color) !important;
+}
+
+.Professional_cosmetologists .row {
+    text-align: center;
+}
+
+@media screen and (min-width:767px) {
+    html {
+        font-size: 10px;
+    }
+
+
+}
+
+@media screen and (min-width:767px) and (max-width: 1024px) {
+    .image_about_text-box {
+        left: -5px;
+        top: 287px;
+        max-width: 439px;
+    }
+
+    .background_section .wecancreate_heading {
+        font-size: 5rem;
+    }
+
+    .background_section .imagine_heading {
+        font-size: 5rem;
+    }
+
+    .background_section {
+        padding: 18.5rem 1rem;
+    }
+
+
+
+    .image_about {
+        width: 100%;
+    }
+
+    .know_more .know_para {
+        font-size: 2rem;
+    }
+
+    .know_more h6 {
+        font-size: 3rem;
+    }
+
+    .know_more h2 {
+        font-size: 4rem;
+    }
+
+    .images_about1_class {
+        width: 500px;
+    }
+
+    .professional_container {
+        margin-top: 2rem;
+    }
+
+    .image-column::after {
+        content: '';
+        height: 56.1rem;
+        width: 69.4rem;
+        top: -24px;
+        left: -28px;
+    }
+
+    .image-column_price::after {
+        content: '';
+        height: 55.1rem;
+        width: 68.4rem;
+        top: -34px;
+        left: 93px;
+
+    }
+
+    .treatments_prices .row {
+        gap: 5rem;
+    }
+
+    .big_heading {
+        font-size: 5.2rem;
+    }
+
+    .treatment_textbox h3 {
+        font-size: 2.4rem;
+    }
+
+    .bringing_joy_text {
+        top: 115%;
+        left: 38%;
+    }
+
+    .bringing_the_joy {
+        background-position: right;
+        height: 54rem;
+    }
+
+    .experience_12 {
+        top: 70rem;
+        left: -12px;
+        align-items: center;
+        max-width: 56rem;
+    }
+
+    .years .years_experience {
+        font-size: 2.2rem;
+    }
+
+    .beauty_textbox {
+        width: 100%;
+        max-width: 277px;
+        padding: 3.2rem 0;
+    }
+
+    .button_contact {
+        display: none;
+    }
+
+    .modal_button {
+        font-size: 2rem;
+        padding: 1.2rem 1.4rem;
+        top: 18rem;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .background_section .wecancreate_heading {
+        font-size: 3rem;
+        line-height: 4rem;
+    }
+
+    .background_section .imagine_heading {
+        font-size: 3rem;
+        line-height: 4rem;
+    }
+
+    .appointment_call .make,
+    .appointment_call .phone {
+        font-size: 1rem;
+        margin: 0.2rem;
+    }
+
+    .appointment i {
+        font-size: 19px;
+        width: 2.8rem;
+        height: 2.8rem;
+    }
+
+    .background_section {
+        height: 46rem;
+    }
+
+    .background_section h6 {
+        font-size: 1rem;
+    }
+
+    .background_section .heading-para {
+        font-size: 0.9rem;
+    }
+
+
+
+    .know_more .know_para {
+        font-size: 1rem;
+    }
+
+    .mini_heading {
+        font-size: 1rem;
+    }
+
+    .big_heading {
+        font-size: 2rem;
+    }
+
+    .discover_button {
+        font-size: 1rem;
+        padding: 10px 25px;
+    }
+
+    .image_about_text-box h3 {
+        font-size: 2rem;
+    }
+
+    .image_about_text-box p {
+        font-size: 1rem;
+    }
+
+    .images_about1_class {
+        width: 100%;
+    }
+
+    .image_about {
+        width: 100%;
+        padding-top: 4rem;
+    }
+
+    .beautiful p {
+        font-size: 0.9rem
+    }
+
+    .beauty_textbox h3 {
+        font-size: 1.8rem;
+    }
+
+    .beauty_textbox {
+        max-width: 800px;
+        padding: 1rem 4rem;
+        transform: translate(19px, -119px);
+    }
+
+    .footer_icons a {
+        font-size: 1rem;
+        padding: 0.2rem;
+        margin: 0.3rem;
+
+    }
+
+    .copyright {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .terms_conditions {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .articles_news_container p {
+        font-size: 0.9rem;
+    }
+
+    .article_image_textbox h4 {
+        font-size: 1.2rem;
+    }
+
+    .book_appointment_container h2 {
+        max-width: 800px;
+    }
+
+    .book_appointment .subheading {
+        font-size: 1.6rem;
+    }
+
+    .book_appointment p {
+        font-size: 1rem;
+    }
+
+    .form_class label {
+        font-size: 1rem;
+    }
+
+    .form_class :placeholder-shown {
+        font-size: 1rem;
+    }
+
+    .form_class select {
+        font-size: 1rem;
+    }
+
+    .image_about_appointment {
+        height: 24.8rem;
+    }
+
+    .profession_textbox h3 {
+        font-size: 1.5rem;
+    }
+
+    .profession_textbox p {
+        font-size: 1rem;
+    }
+
+    .team_border {
+        height: 25.8rem;
+    }
+
+    .team_professional {
+        height: 35rem;
+    }
+
+    .team_image {
+        margin-top: 1rem;
+    }
+
+    .bringing_joy_text {
+        padding: 31rem 0 10rem;
+    }
+
+    .experience_12 {
+        background-color: VAR(--main_color);
+        position: absolute;
+        top: 314px;
+        max-width: 364px;
+        padding: 30px 49px;
+        left: -69px;
+    }
+
+    .experience_12 .number {
+        font-size: 4rem;
+    }
+
+    .years .years_experience {
+        font-size: 2rem;
+    }
+
+    .para_years {
+        font-size: 1rem;
+    }
+
+    .treatment_textbox h3 {
+        font-size: 1.4rem;
+    }
+
+    .treatment_textbox p {
+        font-size: 1rem;
+    }
+
+    .treatment_price p {
+        font-size: 1.4rem;
+    }
+
+    .image-column::after {
+        height: 22.1rem;
+        width: 20.4rem;
+        top: 48px;
+        left: -34px;
+    }
+
+    .button_contact {
+        display: none;
+    }
+}
